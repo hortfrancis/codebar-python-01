@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Data files
+*.csv
+*.zip
+*.json
+
+# Zone Identifier (Windows)
+*:Zone.Identifier
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
