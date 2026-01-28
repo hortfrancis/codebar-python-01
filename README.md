@@ -2,6 +2,10 @@
 
 A fun Python data analysis project visualizing dog owner statistics from Kaggle dataset (2015-2017).
 
+_Vibed_ up ✨ very quickly as an example for how to use GitHub Copilot agentically in VSCode to explore an existing dataset using Python, and visualising insights with a basic webpage.  
+
+Created at [Codebar Cambridge](https://codebar.io/cambridge) on 28/01/2026. 
+
 ## Features
 
 - **Data Analysis**: Python script using pandas for analyzing dog ownership trends
@@ -41,6 +45,11 @@ This project uses dog owner data from Zurich. Place the following CSV files in t
 - `20160307hundehalter.csv`
 - `20170308hundehalter.csv`
 - `zuordnungstabellehunderassehundetyp.csv`
+
+The dataset can be found on Kaggle: 
+[kaggle.com/datasets/kmader/dogs-of-zurich](https://www.kaggle.com/datasets/kmader/dogs-of-zurich)
+
+You will need to download the `.zip` file to access the `.csv` files. 
 
 ## Technologies
 
